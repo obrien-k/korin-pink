@@ -57,7 +57,7 @@ Parking Lot
 
 [2019-01-18](https://witch.plus/cn/2019-01-18.mp4)
 
-[2019-04-25](https://youtu.be/sBuCyJc8DQQ) - Build a PC
+[2019-04-25](https://youtu.be/sBuCyJc8DQQ) - [Build a PC](./building-a-pc.md)
 
 [2019-07-12](https://witch.plus/cn/codenoobs-071219.mp4)
 
