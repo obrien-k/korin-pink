@@ -8,6 +8,10 @@ description: "korin.pink community wiki"
 
 ---
 
+## Stellar
+
+Browse the [Playlists collection](/wiki/stellar/playlists/) for ALICIA and x, two audio CD mixes with tracklists and downloadable M3Us.
+
 ## IRC
 
 korin.pink runs [Ergo](https://ergo.chat/) — a modern IRCv3 server with built-in history, SASL auth, and TLS. No account required to lurk, but registering your nick lets you link it to your Stellar account and earn [IRCScore](/wiki/irc/irc-score).
